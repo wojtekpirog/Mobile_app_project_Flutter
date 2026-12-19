@@ -11,6 +11,6 @@ class BasicTextFormField extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return TextFormField(initialValue: initialValue);
+    return BasicTextFormField(initialValue: initialValue);
   }
 }

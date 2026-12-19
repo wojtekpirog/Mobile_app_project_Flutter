@@ -58,7 +58,7 @@ class LoginView extends StatelessWidget{
                   const Text(
                     AppTexts.signUp,
                     style: TextStyle(fontSize: 30)
-                  )
+                  ),
                 ],
               ),
             ),
