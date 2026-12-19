@@ -5,6 +5,8 @@ import 'package:dsw62222/utils/app_colors.dart';
 import 'package:dsw62222/views/register/register_view.dart';
 // Custom widgets
 import 'package:dsw62222/views/widgets/basic_text_form_field.dart';
+// Support for SVG
+import 'package:flutter_svg/flutter_svg.dart';
 
 // Ekran logowania
 class LoginView extends StatelessWidget{
@@ -28,7 +30,7 @@ class LoginView extends StatelessWidget{
                 children: [
                   const SizedBox(height: 62),
                   // Logo
-                  Image.asset(
+                  SvgPicture.asset(
                     AppImages.logo,
                     width: 129,
                     height: 129
